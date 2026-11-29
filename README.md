@@ -4,7 +4,7 @@ My personal portfolio: a scroll-driven ocean where the fish are the navigation. 
 
 Live site: https://tropicalfish041.com/
 
-Built with Next.js, React, TypeScript, and CSS/SVG, deployed on Vercel. I designed it and used AI to help write the code, but I review, debug, and make the architecture decisions myself.
+Built with Next.js, React, TypeScript, and CSS/SVG on Vercel. I designed it and drew all the SVGs myself. AI helped with the code, but I reviewed every line, fixed bugs, made the architecture calls, and wrote the regression tests.
 
 ## Run it locally
 

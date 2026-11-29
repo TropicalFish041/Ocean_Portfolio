@@ -1,5 +1,6 @@
 node_modules/
 .next/
+.idea/
 out/
 *.tsbuildinfo
 .DS_Store

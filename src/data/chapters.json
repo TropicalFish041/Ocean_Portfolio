@@ -55,7 +55,7 @@
       },
       {
         "title": "Bird Species Interaction Network",
-        "text": "Core Algorithm Developer · I turned Haversine distance and Jaccard-based similarity into weighted-graph algorithms to model seasonal bird co-occurrence from 6,000 iNaturalist observations. Restructuring the nested computations and cutting redundant comparisons brought load time from 150 seconds down to 30, which is an 80% reduction.
+        "text": "Core Algorithm Developer · I turned Haversine distance and Jaccard-based similarity into weighted-graph algorithms to model seasonal bird co-occurrence from 6,000 iNaturalist observations. Restructuring the nested computations and cutting redundant comparisons brought load time from 150 seconds down to 30, which is an 80% reduction."
       },
       {
         "title": "AACorn · Visual AAC Communication Board",
