@@ -1,0 +1,109 @@
+[
+  {
+    "id": "about",
+    "image": "/fish/lionfish.svg",
+    "fishName": "Lionfish",
+    "title": "About Me",
+    "items": [
+      {
+        "title": "Hello, I’m Ruoshui!",
+        "text": "I’m a second-year Computer Science Specialist at the University of Toronto, also majoring in Classics. I’m especially interested in the difference between getting something right and understanding why it’s right — whether that’s proving an algorithm correct, finding a hidden system failure, or testing whether a language model actually understands grammar."
+      },
+      {
+        "title": "Education",
+        "text": "University of Toronto · B.Sc., Computer Science Specialist and Classics (Greek and Latin) Major · Expected June 2029 · cGPA: 4.0/4.0. My coursework covers proof-based multivariable calculus, linear algebra, algorithms and data structures, probability and statistics, software design, classical Latin, and Ancient Greek."
+      },
+      {
+        "title": "Research Interests",
+        "text": "I’m interested in evaluating and improving how reliable language models are, especially whether they can reason compositionally, recognize ambiguity, and generalize beyond patterns they’ve seen. I also care about formal methods, verification, and where mathematical reasoning meets AI."
+      },
+      {
+        "title": "Language & Structure",
+        "text": "Studying Ancient Greek and Latin alongside computer science has changed how I think about language. In Latin, grammatical relationships can depend more on morphology and agreement than on word order. That makes highly inflected languages a good way to test whether language models follow grammatical constraints or just rely on familiar surface patterns."
+      },
+      {
+        "title": "Current Research Proposal",
+        "text": "Can language models find every grammatically valid subject–object reading in Latin, instead of just picking the most likely one? I’m proposing a study with controlled minimal pairs that vary case syncretism, agreement, and word order, evaluated by exact set match. I’d also give the model explicit morphological information, so we can tell apart errors in morphological recognition from failures in syntactic reasoning."
+      },
+      {
+        "title": "How I Approach Problems",
+        "text": "I like turning mathematical ideas into algorithms, but implementation is only half of it. I also want to understand where an approach becomes inefficient, what assumptions it relies on, and how to test whether it actually works. That’s the mindset I’ve brought to graph modelling, robotics validation, software architecture, and research design for language-model evaluation."
+      },
+      {
+        "title": "Award",
+        "text": "International Merit Admission Award, Faculty of Arts & Science, University of Toronto, received in 2025–26 and renewed for 2026–27."
+      },
+      {
+        "title": "Languages",
+        "text": "Mandarin (native), English (fluent), Ancient Greek and Classical Latin (academic study). I’m especially interested in morphology, syntax, and how grammatical structures can be represented computationally."
+      },
+      {
+        "title": "Current Interests",
+        "text": "LLM evaluation · Computational linguistics · Compositional reasoning · Morphosyntax · Low-resource languages · Reliable AI · Formal methods · Algorithm design."
+      }
+    ]
+  },
+  {
+    "id": "projects",
+    "image": "/fish/peppermint-angelfish.svg",
+    "fishName": "Peppermint Angelfish",
+    "title": "Projects & Experience",
+    "items": [
+      {
+        "title": "Zhiyuan Robotics",
+        "text": "Software Integration · Testing InternI designed and ran integration tests for embodied AI robotic arm systems, checked system outputs, and flagged functional discrepancies. I wrote up test procedures, failure cases, and validation results so engineers could reproduce issues and improve reliability."
+      },
+      {
+        "title": "Bird Species Interaction Network",
+        "text": "Core Algorithm Developer · I turned Haversine distance and Jaccard-based similarity into weighted-graph algorithms to model seasonal bird co-occurrence from 6,000 iNaturalist observations. Restructuring the nested computations and cutting redundant comparisons brought load time from 150 seconds down to 30, which is an 80% reduction.
+      },
+      {
+        "title": "AACorn · Visual AAC Communication Board",
+        "text": "Technical Lead · I led a four-person team building a Java communication app for autistic children. I defined the MVP and system specs, designed the core engine that turns pictogram sequences and grammar rules into sentences, and built the caregiver PIN access control. I also fixed integration issues and reviewed teammates’ code for architecture, correctness, and test coverage."
+      },
+      {
+        "title": "Team Cobalt · VR Game",
+        "text": "Technical Lead · I joined an OCAD student VR team during its final development week and led the Unity/C# gameplay implementation. I built projectile mechanics, spatial target selection, and hit detection, plus the software–hardware interface connecting an ESP32 Bluetooth guitar controller to event-driven gameplay. The finished game was exhibited at VRTO 2026."
+      },
+      {
+        "title": "Pattern Recognition",
+        "text": "Research Assistant · Before university, I implemented PCA/SVM-based face recognition experiments in Python using OpenCV, scikit-learn, and NumPy for preprocessing, feature extraction, and classification. It was my first hands-on experience turning mathematical ML methods into working code."
+      },
+      {
+        "title": "Ocean Portfolio",
+        "text": "Designer and Developer · You’re looking at it. I designed the whole site from scratch and drew all the original SVG artwork, then built it as an interactive, scroll-driven experience with Next.js, React, and TypeScript. I used AI-assisted development but reviewed every line of generated code myself and wrote automated regression tests."
+      },
+      {
+        "title": "SMILES",
+        "text": "Volunteer · I run weekly SMILES sessions for high school girls with developmental disabilities, working with a certified Educational Assistant to build independent living skills and community participation."
+      },
+      {
+        "title": "Independent Illustrator & Media Creator",
+        "text": "I do commissioned illustration and motion/video work, and design and sell my own merch at conventions. Since 2023, I've handled everything from client briefs and revisions to production and booth sales."
+      },
+      {
+        "title": "Film Archive & Translation",
+        "text": "I translate and technically edit bilingual subtitles for historical and international films: handling accuracy, timing, encoding, and QC. Some of my releases have over 10,000 downloads."
+      }
+    ]
+  },
+  {
+    "id": "shark",
+    "image": "/fish/shark-and-pilotfish.svg",
+    "fishName": "Shark and pilot fish",
+    "title": "Arts",
+    "items": []
+  },
+  {
+    "id": "experience",
+    "image": "/fish/opah.svg",
+    "fishName": "Opah",
+    "title": "Miscellaneous",
+    "items": [
+      {
+        "title": "Film & Video Game Favorites",
+        "text": "Two personal charts of my all-time film and video game favourites, made on November 4, 2025."
+      }
+    ]
+  }
+]
