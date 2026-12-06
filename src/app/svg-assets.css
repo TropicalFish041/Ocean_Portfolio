@@ -246,3 +246,21 @@ body .chapter-section--about .chapter-section__explore > span {
 
 /* Use the same readable yellow in the Arts image-preview dialog and its close button. */
 .detail-dialog dialog, .detail-dialog dialog > button { background: #F8FD89 !important; }
+
+/* Project title links inherit their heading size and weight, not body-link styling. */
+body .detail-dialog__content article h3 a {
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit;
+  color: inherit;
+}
+
+/* Keep Experience role labels separate from the description, without changing other chapters. */
+body .detail-dialog__content article h3.project-title-with-subtitle { margin-bottom: 4px; }
+body .detail-dialog__content article p.project-subtitle {
+  margin: 0 0 12px;
+  font-size: clamp(15px, 1.35vw, 18px) !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  opacity: .85;
+}

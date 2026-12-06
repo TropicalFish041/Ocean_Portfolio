@@ -55,7 +55,7 @@
       },
       {
         "title": "Noah's Resonance · Team Cobalt",
-        "text": "Lead developer · I joined an OCAD student VR game team in its final development week. I implemented core gameplay in Unity and C#, including projectile spawning, color-based target selection, and distance-based hit judgment. I connected an ESP32 Bluetooth guitar controller to gameplay through input parsing and C# events, so playing a guitar string could trigger the corresponding in-game action. I also worked on scene transitions and opening animation bugs before the game was exhibited at VRTO 2026."
+        "text": "Technical lead · I joined an OCAD student VR game team in its final development week. I implemented core gameplay in Unity and C#, including projectile spawning, color-based target selection, and distance-based hit judgment. I connected an ESP32 Bluetooth guitar controller to gameplay through input parsing and C# events, so playing a guitar string could trigger the corresponding in-game action. I also worked on scene transitions and opening animation bugs before the game was exhibited at VRTO 2026."
       },
       {
         "title": "Ocean Portfolio",

@@ -35,7 +35,7 @@
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: contain;
-  background: #002FA7;
+  background: #F8FD89;
   border: 1px solid #000;
   border-radius: 2px;
 }
@@ -64,7 +64,7 @@
 .imageFallback {
   display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
   gap: 8px; min-height: 150px; padding: 16px;
-  border: 1px solid #000; background: #002FA7;
+  border: 1px solid #000; background: #F8FD89;
 }
 .imageFallback button, .imageFallback a {
   font: inherit; font-size: 15px !important; color: #000;
@@ -76,14 +76,14 @@
   width: calc(100vw - 20px); height: calc(100dvh - 20px);
   max-width: none; max-height: none; margin: auto;
   padding: 44px 18px 18px; border: 1px solid #000;
-  background: #002FA7; color: #000; overflow: auto;
+  background: #F8FD89; color: #000; overflow: auto;
 }
 .zoomDialog[open] { display: flex; align-items: center; justify-content: center; }
 .zoomDialog::backdrop { background: rgba(0, 0, 0, .78); }
 .zoomImage { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100dvh - 100px); object-fit: contain; }
 .zoomClose {
   position: fixed; top: 18px; right: 20px; z-index: 1;
-  border: 1px solid #000; border-radius: 50%; background: #002FA7;
+  border: 1px solid #000; border-radius: 50%; background: #F8FD89;
   color: #000; width: 42px; height: 42px; font-size: 29px; line-height: 1;
   cursor: pointer;
 }
