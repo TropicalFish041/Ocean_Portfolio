@@ -6,40 +6,24 @@
     "title": "About Me",
     "items": [
       {
-        "title": "Hello, I’m Ruoshui!",
-        "text": "I’m a second-year Computer Science Specialist at the University of Toronto, also majoring in Classics. I’m especially interested in the difference between getting something right and understanding why it’s right — whether that’s proving an algorithm correct, finding a hidden system failure, or testing whether a language model actually understands grammar."
+        "title": "Hello, I'm Ruoshui!",
+        "text": "I'm a second-year Computer Science Specialist at the University of Toronto, also majoring in Classics. I enjoy working with mathematical problems and writing code to test my ideas. Lately, I've been experimenting with Latin language models and studying how they represent grammar."
       },
       {
         "title": "Education",
-        "text": "University of Toronto · B.Sc., Computer Science Specialist and Classics (Greek and Latin) Major · Expected June 2029 · cGPA: 4.0/4.0. My coursework covers proof-based multivariable calculus, linear algebra, algorithms and data structures, probability and statistics, software design, classical Latin, and Ancient Greek."
+        "text": "University of Toronto · B.Sc., Computer Science Specialist and Classics (Greek and Latin) Major · Expected June 2029 · cGPA: 4.0/4.0. My coursework includes proof-based multivariable calculus, linear algebra, algorithms, probability, statistics, software design, Classical Latin, and Ancient Greek. I received the International Merit Admission Award in 2025–26, renewed for 2026–27."
       },
       {
-        "title": "Research Interests",
-        "text": "I’m interested in evaluating and improving how reliable language models are, especially whether they can reason compositionally, recognize ambiguity, and generalize beyond patterns they’ve seen. I also care about formal methods, verification, and where mathematical reasoning meets AI."
+        "title": "What I want to study",
+        "text": "Take the Latin sentence 'animal corpus tangit'. Either noun can be the subject, since both have identical nominative and accusative forms. I'm interested in whether language models can recognize all valid readings and use grammatical constraints to rule out invalid ones. I'm also interested in formal verification and how we can test the reasoning behind a model's predictions."
       },
       {
-        "title": "Language & Structure",
-        "text": "Studying Ancient Greek and Latin alongside computer science has changed how I think about language. In Latin, grammatical relationships can depend more on morphology and agreement than on word order. That makes highly inflected languages a good way to test whether language models follow grammatical constraints or just rely on familiar surface patterns."
-      },
-      {
-        "title": "Current Research Proposal",
-        "text": "Can language models find every grammatically valid subject–object reading in Latin, instead of just picking the most likely one? I’m proposing a study with controlled minimal pairs that vary case syncretism, agreement, and word order, evaluated by exact set match. I’d also give the model explicit morphological information, so we can tell apart errors in morphological recognition from failures in syntactic reasoning."
-      },
-      {
-        "title": "How I Approach Problems",
-        "text": "I like turning mathematical ideas into algorithms, but implementation is only half of it. I also want to understand where an approach becomes inefficient, what assumptions it relies on, and how to test whether it actually works. That’s the mindset I’ve brought to graph modelling, robotics validation, software architecture, and research design for language-model evaluation."
-      },
-      {
-        "title": "Award",
-        "text": "International Merit Admission Award, Faculty of Arts & Science, University of Toronto, received in 2025–26 and renewed for 2026–27."
+        "title": "Current research proposal",
+        "text": "Can language models recover every grammatically valid subject–object reading in Latin? I'm designing controlled sentence pairs that vary case syncretism, agreement, and word order. I'd evaluate the predicted sets of readings using exact set match, then repeat the experiment with explicit morphological information to investigate whether errors come from morphology or syntactic reasoning."
       },
       {
         "title": "Languages",
-        "text": "Mandarin (native), English (fluent), Ancient Greek and Classical Latin (academic study). I’m especially interested in morphology, syntax, and how grammatical structures can be represented computationally."
-      },
-      {
-        "title": "Current Interests",
-        "text": "LLM evaluation · Computational linguistics · Compositional reasoning · Morphosyntax · Low-resource languages · Reliable AI · Formal methods · Algorithm design."
+        "text": "Mandarin (native), English (fluent), Classical Latin and Ancient Greek (academic study). I'd like to use my Classics background to study computational problems involving morphology and syntax."
       }
     ]
   },
@@ -50,40 +34,48 @@
     "title": "Projects & Experience",
     "items": [
       {
-        "title": "Zhiyuan Robotics",
-        "text": "Software Integration · Testing InternI designed and ran integration tests for embodied AI robotic arm systems, checked system outputs, and flagged functional discrepancies. I wrote up test procedures, failure cases, and validation results so engineers could reproduce issues and improve reliability."
+        "title": "LatinSubSense",
+        "text": "Independent NLP research · I wanted to see whether Latin BERT distinguishes grammatical case even when the surface token is identical. I built a Python pipeline that extracted 2,576 examples from 205,566 words in UD Latin PROIEL, using PyTorch and Hugging Face Transformers for batched inference. My scikit-learn logistic regression probe reached a macro-F1 of 0.905 on 96 instances of the same subword token, compared with 0.415 using static embeddings. The evaluation used lemma-disjoint cross-validation. When exact alignment failed for the prefix re-, I screened 14 verbal prefixes and relaxed the offset criterion, recovering 63.1% of the re- candidates for prefix-bearing subword analysis. There were still too few distinct lemmas per token group to train a semantic classifier."
+      },
+      {
+        "title": "Tonnetz-music",
+        "text": "Collaborative research · I'm studying whether mathematical descriptions of chord transitions can help predict emotion in symbolic music. I built a Neo-Riemannian PLR graph with 24 triads and 36 edges, implemented BFS shortest paths and pitch-class voice-leading distances, and compared all 276 distinct unordered chord pairs. I proposed a conditional residual called graph–voice-leading discordance (GVLD) and analyzed its theoretical properties using Python and Matplotlib. I also wrote sequence-level feature extraction and pytest tests for transposition invariance and missing chord events. The theoretical analysis is implemented; emotion prediction is still a planned experiment."
       },
       {
         "title": "Bird Species Interaction Network",
-        "text": "Core Algorithm Developer · I turned Haversine distance and Jaccard-based similarity into weighted-graph algorithms to model seasonal bird co-occurrence from 6,000 iNaturalist observations. Restructuring the nested computations and cutting redundant comparisons brought load time from 150 seconds down to 30, which is an 80% reduction."
+        "text": "Core algorithm developer · I built four seasonal weighted graphs from 6,000 iNaturalist observations using pandas, Haversine distance, and Jaccard-based co-occurrence scores. I used bidirectional proximity counts to limit repeated counting of sightings. The initial implementation took about 150 seconds to load. I brought that down to 30 seconds by refactoring three modules, aggregating species data with dictionaries, removing redundant graph updates, and introducing a shared proximity function that stops at the first valid match. I also wrote 10 pytest tests for distance calculations, Jaccard scores, spatial and temporal filtering, and NumPy-based image masking."
       },
       {
         "title": "AACorn · Visual AAC Communication Board",
-        "text": "Technical Lead · I led a four-person team building a Java communication app for autistic children. I defined the MVP and system specs, designed the core engine that turns pictogram sequences and grammar rules into sentences, and built the caregiver PIN access control. I also fixed integration issues and reviewed teammates’ code for architecture, correctness, and test coverage."
+        "text": "Technical lead · I led a four-person team building a Java Swing communication app for autistic children. I implemented the request-building and caregiver PIN use cases using Clean Architecture, WordType grammar rules, and Jackson JSON persistence. Children can build sentences such as 'I want to play ball' or use three one-tap actions for Help, Stop, and Break. I also fixed ARASAAC image loading by parallelizing six initial pictogram searches with CompletableFuture and moving image requests into SwingWorker tasks, using HashMap caching and HashSet deduplication. I wrote JUnit 5 unit and integration tests and reviewed teammates' pull requests."
       },
       {
-        "title": "Team Cobalt · VR Game",
-        "text": "Technical Lead · I joined an OCAD student VR team during its final development week and led the Unity/C# gameplay implementation. I built projectile mechanics, spatial target selection, and hit detection, plus the software–hardware interface connecting an ESP32 Bluetooth guitar controller to event-driven gameplay. The finished game was exhibited at VRTO 2026."
+        "title": "Zhiyuan Robotics",
+        "text": "Software integration and testing intern · I used ROS2, Python, and pytest to write and run integration tests for embodied AI robotic arms. I checked interface responses, task completion, execution times, and exception handling against functional requirements. When tests failed, I documented the output discrepancies and reproduction steps, then helped my supervisor investigate the issues and retest fixes."
       },
       {
-        "title": "Pattern Recognition",
-        "text": "Research Assistant · Before university, I implemented PCA/SVM-based face recognition experiments in Python using OpenCV, scikit-learn, and NumPy for preprocessing, feature extraction, and classification. It was my first hands-on experience turning mathematical ML methods into working code."
+        "title": "Noah's Resonance · Team Cobalt",
+        "text": "Lead developer · I joined an OCAD student VR game team in its final development week. I implemented core gameplay in Unity and C#, including projectile spawning, color-based target selection, and distance-based hit judgment. I connected an ESP32 Bluetooth guitar controller to gameplay through input parsing and C# events, so playing a guitar string could trigger the corresponding in-game action. I also worked on scene transitions and opening animation bugs before the game was exhibited at VRTO 2026."
       },
       {
         "title": "Ocean Portfolio",
-        "text": "Designer and Developer · You’re looking at it. I designed the whole site from scratch and drew all the original SVG artwork, then built it as an interactive, scroll-driven experience with Next.js, React, and TypeScript. I used AI-assisted development but reviewed every line of generated code myself and wrote automated regression tests."
+        "text": "Designer and developer · You're looking at it! I designed the ocean environment and drew the original SVG artwork. I built the site with Next.js, React, TypeScript, and CSS/SVG, using fish as navigation and scroll-triggered animations to move between sections. I also built the artwork timeline with image galleries and playable videos. I used AI-assisted coding and reviewed the generated code myself. The repository includes nine Node.js regression test files covering animation behavior, SVG assets, navigation, and media presentation."
+      },
+      {
+        "title": "Pattern Recognition",
+        "text": "Research assistant · Before university, I worked on face recognition experiments using PCA and SVM classifiers. I used Python, OpenCV, NumPy, and scikit-learn to preprocess facial images, extract principal components, and classify the resulting features."
       },
       {
         "title": "SMILES",
-        "text": "Volunteer · I run weekly SMILES sessions for high school girls with developmental disabilities, working with a certified Educational Assistant to build independent living skills and community participation."
+        "text": "Volunteer · I help run weekly sessions for high school girls with developmental disabilities in collaboration with an Educational Assistant. Our activities focus on independent living skills and participation in the community."
       },
       {
         "title": "Independent Illustrator & Media Creator",
-        "text": "I do commissioned illustration and motion/video work, and design and sell my own merch at conventions. Since 2023, I've handled everything from client briefs and revisions to production and booth sales."
+        "text": "I've been taking illustration commissions and designing merchandise since 2023. I also make motion and video artwork. I handle client briefs, revisions, production, and convention booth sales myself. You can find some of my work in the art section of this website."
       },
       {
         "title": "Film Archive & Translation",
-        "text": "I translate and technically edit bilingual subtitles for historical and international films: handling accuracy, timing, encoding, and QC. Some of my releases have over 10,000 downloads."
+        "text": "I translate and edit bilingual subtitles for historical and international films, including subtitle timing, encoding, and quality checks. Some of my releases have received over 10,000 downloads."
       }
     ]
   },

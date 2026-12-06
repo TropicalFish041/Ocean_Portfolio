@@ -89,7 +89,7 @@ html, body { background: #002FA7 !important; color: #000 !important; }
 .hero__contact-brush svg [fill] { fill: #000 !important; }
 .hero__contact-brush svg [stroke] { stroke: #000 !important; }
 .detail-dialog {
-  background: #002FA7 !important; color: #000 !important;
+  background: #F8FD89 !important; color: #000 !important;
   border-color: #000 !important; box-shadow: none !important;
   backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
 }
@@ -102,7 +102,7 @@ html, body { background: #002FA7 !important; color: #000 !important; }
   color: #000 !important; text-shadow: none !important;
 }
 .detail-dialog__content article, .detail-dialog__close { border-color: #000 !important; }
-.detail-dialog__close:hover { background: #002FA7 !important; }
+.detail-dialog__close:hover { background: #F8FD89 !important; }
 button:focus-visible { outline-color: #000 !important; }
 /* Keep Neco Medium (500) across the site, fish side labels in Neco Black (900). */
 body, body * { font-family: 'Neco', Georgia, serif !important; font-weight: 500 !important; }
@@ -243,3 +243,6 @@ body .chapter-section--about .chapter-section__explore > span {
     font-size: clamp(28px, 7.2vw, 42px);
   }
 }
+
+/* Use the same readable yellow in the Arts image-preview dialog and its close button. */
+.detail-dialog dialog, .detail-dialog dialog > button { background: #F8FD89 !important; }

@@ -35,7 +35,9 @@ export default function ChapterDialog({ chapter, onClose }: Props) {
               ) : (
                 <>
                   <h3>{item.title}</h3>
-                  <p>{item.text}</p>
+                  <p>{chapter.id === 'contact' && item.title === 'Github'
+                    ? <a href="https://github.com/TropicalFish041" target="_blank" rel="noopener noreferrer">{item.text}</a>
+                    : item.text}</p>
                 </>
               )}
             </article>
